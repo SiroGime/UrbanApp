@@ -1,0 +1,44 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.env/
+.env.*
+!.env.example
+
+# =========================
+# Django
+# =========================
+*.log
+db.sqlite3
+staticfiles/
+media/
+
+# =========================
+# Django Migrations (opcional)
+# Si querés versionarlas, borrá estas líneas
+# =========================
+**/migrations/__pycache__/
+
+# =========================
+# Docker
+# =========================
+*.env.docker
+docker-data/
+
+# =========================
+# OS / IDE
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

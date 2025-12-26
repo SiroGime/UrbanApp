@@ -1,0 +1,5 @@
+services:
+  ingest_service:
+    build: ./ingest_service
+    ports:
+      - "8001:8000"
